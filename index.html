@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shubham Chhabra | Learning, Building, Growing</title>
+  <meta name="description"
+    content="Personal portfolio and landing profile page of Shubham Chhabra, a BCA student at Disha Institute of Science & Technology Dhampur. Passionate about technology, programming, and AI.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dark-theme">
+  <!-- Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress"></div>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>Shubham.
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="resume.html" class="nav-link" target="_blank">Resume <i class="fa-solid fa-file-pdf"></i></a>
+        <a href="#contact" class="nav-link contact-btn">Let's Talk</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="mobile-toggle" class="mobile-toggle-btn" aria-label="Toggle menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-glow"></div>
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="badge hero-badge"><i class="fa-solid fa-graduation-cap"></i> BCA Student</span>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Shubham Chhabra</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I am &nbsp;<span class="typewriter" id="typewriter"></span><span class="cursor">&nbsp;</span>
+          </h2>
+          <p class="hero-description">
+            Building my foundation in programming, software development, and modern technologies while exploring the
+            future of artificial intelligence.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#certifications" class="btn btn-secondary">View Credentials</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/15082005shubham-chhabra" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/shubhamchhabra710edu-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="mailto:chhabrashubham1508@gmail.com" aria-label="Email Me">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="avatar-wrapper">
+            <div class="avatar-ring ring-1"></div>
+            <div class="avatar-ring ring-2"></div>
+            <img src="avatar.jpeg" alt="Shubham Chhabra Avatar" class="profile-avatar">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">My Journey & Purpose</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card glass">
+            <p class="about-lead">
+              "I am pursuing BCA at Disha Institute of Science & Technology Dhampur (affiliated with Mahatma Jyotiba
+              Phule Rohilkhand University, Bareilly) with a strong interest in technology, programming, and
+              problem-solving."
+            </p>
+            <p>
+              Currently building my foundation in programming languages, databases, and web technologies, I am eager to
+              apply my knowledge in real-world projects and internships.
+            </p>
+            <p>
+              Curious by nature and driven by growth, I am actively exploring different domains of computer applications
+              to discover my strengths and build a career in IT and software development.
+            </p>
+            <p>
+              I believe in continuous learning, teamwork, and applying practical solutions to challenges. Open to
+              internships, collaborations, and opportunities that will help me gain hands-on experience and contribute
+              meaningfully.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-num">4+</span>
+                <span class="highlight-text">Certifications</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-num">BCA</span>
+                <span class="highlight-text">Undergrad</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-num">AI</span>
+                <span class="highlight-text">Focused</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Verifiable Certifications</h2>
+        </div>
+        <div class="certifications-grid">
+          <!-- Cert 1: Claude 101 -->
+          <div class="cert-card glass">
+            <div class="cert-icon-wrapper anthropic-theme">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <div class="cert-content">
+              <span class="cert-date">March 2026</span>
+              <h3 class="cert-title">Claude 101</h3>
+              <p class="cert-issuer">Anthropic</p>
+              <p class="cert-desc">Explored Anthropic's Claude models, understanding system prompts, structured outputs,
+                and LLM orchestration.</p>
+              <span class="cert-badge">Verified Expert</span>
+            </div>
+          </div>
+
+          <!-- Cert 2: MS AI concepts -->
+          <div class="cert-card glass">
+            <div class="cert-icon-wrapper microsoft-theme">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <div class="cert-content">
+              <span class="cert-date">October 2025</span>
+              <h3 class="cert-title">Introduction to AI Concepts</h3>
+              <p class="cert-issuer">Microsoft</p>
+              <p class="cert-desc">Comprehensive grounding in foundational artificial intelligence concepts, neural
+                networks, and machine learning models.</p>
+              <span class="cert-badge">Microsoft Certified</span>
+            </div>
+          </div>
+
+          <!-- Cert 3: IBM Prompt Engineering -->
+          <div class="cert-card glass">
+            <div class="cert-icon-wrapper ibm-theme">
+              <i class="fa-solid fa-terminal"></i>
+            </div>
+            <div class="cert-content">
+              <span class="cert-date">September 2025</span>
+              <h3 class="cert-title">Prompt Engineering for Everyone</h3>
+              <p class="cert-issuer">IBM</p>
+              <p class="cert-desc">Mastered prompt structuring, context injection, zero/few-shot techniques, and prompt
+                optimization principles.</p>
+              <span class="cert-badge">IBM Certified</span>
+            </div>
+          </div>
+
+          <!-- Cert 4: Google GenAI -->
+          <div class="cert-card glass">
+            <div class="cert-icon-wrapper google-theme">
+              <i class="fa-brands fa-google"></i>
+            </div>
+            <div class="cert-content">
+              <span class="cert-date">May 2024</span>
+              <h3 class="cert-title">Introduction to Generative AI</h3>
+              <p class="cert-issuer">Google Cloud</p>
+              <p class="cert-desc">Core training on generative models, large language models, and cloud-based AI
+                application design patterns.</p>
+              <span class="cert-badge">Google Cloud</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Expertise</span>
+          <h2 class="section-title">Skills & Knowledge Areas</h2>
+        </div>
+        <div class="skills-grid">
+          <!-- Skill Category: Programming -->
+          <div class="skills-category glass">
+            <h3 class="category-title"><i class="fa-solid fa-code"></i> Software Development</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Frontend Dev (HTML, CSS, JS)</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-percent="75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">C / C++ Basics</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-percent="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Database Systems (SQL)</span>
+                  <span class="skill-percentage">65%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-percent="65"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category: AI & Prompting -->
+          <div class="skills-category glass">
+            <h3 class="category-title"><i class="fa-solid fa-wand-magic-sparkles"></i> AI & Prompt Engineering</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Prompt Structuring & Few-Shot</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-percent="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">LLM Orchestration (Claude, GPT)</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-percent="75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Generative AI Workflows</span>
+                  <span class="skill-percentage">70%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-percent="70"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category: Productivity -->
+          <div class="skills-category glass">
+            <h3 class="category-title"><i class="fa-solid fa-sheet-plastic"></i> Productivity & Tools</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Microsoft Excel (Advanced Formulas)</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-percent="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Git & Version Control</span>
+                  <span class="skill-percentage">60%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-percent="60"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Technical Problem Solving</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" data-percent="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Academic Timeline</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2023 - Present</div>
+            <div class="timeline-card glass">
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="timeline-institution">Disha Institute of Science & Technology, Dhampur</p>
+              <p class="timeline-affiliation">Affiliated with Mahatma Jyotiba Phule Rohilkhand University, Bareilly</p>
+              <p class="timeline-desc">Building strong core fundamentals in computer science, software development
+                methodologies, database systems, logic building, and technical applications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3 class="contact-heading">Let's talk about opportunities!</h3>
+            <p class="contact-sub">I'm open to internships, collaborations, or simply discussing prompt engineering and
+              software development.</p>
+
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <h4>Location</h4>
+                  <p>Seohara, Uttar Pradesh, India</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <h4>Email</h4>
+                  <p><a href="mailto:chhabrashubham1508@gmail.com">chhabrashubham1508@gmail.com</a></p>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div>
+                  <h4>LinkedIn</h4>
+                  <p><a href="https://www.linkedin.com/in/15082005shubham-chhabra" target="_blank"
+                      rel="noopener noreferrer">15082005shubham-chhabra</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-container glass">
+            <form id="contact-form" class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name">Name</label>
+                  <input type="text" id="form-name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Email</label>
+                  <input type="email" id="form-email" required placeholder="john@example.com">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" required placeholder="Opportunities / Feedback">
+              </div>
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" required rows="5" placeholder="Write your message here..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary submit-btn">
+                Send Message <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="copyright">&copy; 2026 Shubham Chhabra. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/15082005shubham-chhabra" target="_blank" rel="noopener noreferrer"><i
+            class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/shubhamchhabra710edu-code" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:chhabrashubham1508@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Submissions Dashboard Modal -->
+  <div id="admin-modal" class="modal-overlay">
+    <div class="modal-card glass">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-database"></i> Submissions Dashboard</h3>
+        <button id="close-modal" class="close-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-subtitle">Submissions stored locally in the browser's IndexedDB database.</p>
+        <div class="table-container">
+          <table id="submissions-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Subject</th>
+                <th>Message</th>
+              </tr>
+            </thead>
+            <tbody id="submissions-body">
+              <tr>
+                <td colspan="5" style="text-align: center;">No submissions found.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="export-csv" class="btn btn-secondary"><i class="fa-solid fa-file-csv"></i> Export CSV</button>
+        <button id="clear-db" class="btn btn-secondary" style="border-color: #ef4444; color: #ef4444;"><i class="fa-solid fa-trash-can"></i> Clear Database</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">
+    <div class="toast-content">
+      <i class="fa-solid fa-circle-check"></i>
+      <span id="toast-message">Message sent successfully!</span>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>

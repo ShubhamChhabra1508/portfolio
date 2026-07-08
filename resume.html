@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Shubham Chhabra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --text-primary: #1e293b;
+      --text-secondary: #475569;
+      --border-color: #cbd5e1;
+      --accent-color: #6366f1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text-primary);
+      line-height: 1.5;
+      background: #f1f5f9;
+      padding: 40px 20px;
+    }
+
+    .print-controls {
+      max-width: 800px;
+      margin: 0 auto 20px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #ffffff;
+      padding: 16px 24px;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    .print-info {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .print-info i {
+      color: var(--accent-color);
+      margin-right: 6px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-color);
+      color: #ffffff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: #4f46e5;
+    }
+
+    .resume-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 50px;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+
+    /* Resume Typography & Structure */
+    .header {
+      text-align: center;
+      margin-bottom: 24px;
+      border-bottom: 2px solid var(--text-primary);
+      padding-bottom: 16px;
+    }
+
+    .name {
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+
+    .headline {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--accent-color);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .contact-info a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .contact-info a:hover {
+      color: var(--accent-color);
+    }
+
+    .section {
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+      color: #0f172a;
+    }
+
+    .summary-text {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      text-align: justify;
+    }
+
+    .item {
+      margin-bottom: 16px;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0f172a;
+      margin-bottom: 2px;
+    }
+
+    .item-subheader {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      margin-bottom: 6px;
+    }
+
+    .item-desc {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      padding-left: 14px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .skills-col h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+
+    .skills-col p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    /* Print Styles overrides */
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+      }
+
+      .print-controls {
+        display: none !important;
+      }
+
+      .resume-container {
+        box-shadow: none;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Print Controls Panel -->
+  <div class="print-controls">
+    <div class="print-info">
+      <p><i class="fa-solid fa-circle-info"></i> This resume is structured for Applicant Tracking Systems (ATS). Click print and select <strong>Save as PDF</strong>.</p>
+    </div>
+    <div>
+      <a href="index.html" class="btn" style="background: transparent; color: var(--text-primary); border: 1px solid var(--border-color); margin-right: 8px;"><i class="fa-solid fa-arrow-left"></i> Back</a>
+      <button onclick="window.print()" class="btn"><i class="fa-solid fa-print"></i> Save / Print PDF</button>
+    </div>
+  </div>
+
+  <!-- Resume Card -->
+  <div class="resume-container">
+    
+    <!-- Header -->
+    <div class="header">
+      <h1 class="name">Shubham Chhabra</h1>
+      <div class="headline">BCA Student & AI / Prompt Enthusiast</div>
+      <div class="contact-info">
+        <span><i class="fa-solid fa-location-dot"></i> Seohara, Uttar Pradesh, India</span>
+        <span><i class="fa-solid fa-envelope"></i> <a href="mailto:chhabrashubham1508@gmail.com">chhabrashubham1508@gmail.com</a></span>
+        <span><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/15082005shubham-chhabra" target="_blank">15082005shubham-chhabra</a></span>
+        <span><i class="fa-brands fa-github"></i> <a href="https://github.com/shubhamchhabra710edu-code" target="_blank">shubhamchhabra710edu-code</a></span>
+      </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="section">
+      <h2 class="section-title">Professional Summary</h2>
+      <p class="summary-text">
+        Pursuing Bachelor of Computer Applications (BCA) at Disha Institute of Science & Technology Dhampur (affiliated with Mahatma Jyotiba Phule Rohilkhand University, Bareilly) with a strong interest in technology, programming, and problem-solving. Currently building solid foundations in programming languages, databases, and web technologies. Passionate about exploring domains of computer applications, prompt engineering, and generative AI to discover practical, real-world solutions.
+      </p>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>Bachelor of Computer Applications (BCA)</span>
+          <span>2023 – Present</span>
+        </div>
+        <div class="item-subheader">
+          <span>Disha Institute of Science & Technology, Dhampur</span>
+          <span>Affiliated with MJPRU, Bareilly</span>
+        </div>
+        <ul class="item-desc">
+          <li>Core training in computer science fundamentals, databases, logic development, and applications.</li>
+          <li>Actively exploring software architecture patterns and next-gen AI application building.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="section">
+      <h2 class="section-title">Verifiable Credentials & Certifications</h2>
+      
+      <div class="item">
+        <div class="item-header">
+          <span>Claude 101</span>
+          <span>March 2026</span>
+        </div>
+        <div class="item-subheader">
+          <span>Anthropic</span>
+          <span>Verified Expert</span>
+        </div>
+        <ul class="item-desc">
+          <li>Learned structured system prompting, API orchestration, XML tags containment, and JSON outputs.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Introduction to AI Concepts</span>
+          <span>October 2025</span>
+        </div>
+        <div class="item-subheader">
+          <span>Microsoft</span>
+          <span>Microsoft Certified</span>
+        </div>
+        <ul class="item-desc">
+          <li>Completed training on neural network designs, machine learning subsets, and core AI principles.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Prompt Engineering for Everyone</span>
+          <span>September 2025</span>
+        </div>
+        <div class="item-subheader">
+          <span>IBM</span>
+          <span>IBM Certified</span>
+        </div>
+        <ul class="item-desc">
+          <li>Mastered few-shot prompts, chain-of-thought methods, and context optimization frameworks.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Introduction to Generative AI</span>
+          <span>May 2024</span>
+        </div>
+        <div class="item-subheader">
+          <span>Google Cloud</span>
+          <span>Google Certified</span>
+        </div>
+        <ul class="item-desc">
+          <li>Fundamentals of large language models, training scopes, and cloud generative deployment.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skills-col">
+          <h4>Programming & Software</h4>
+          <p>HTML5, CSS3, JavaScript (ES6+), C, C++ Basics, SQL (Relational Databases)</p>
+        </div>
+        <div class="skills-col">
+          <h4>AI & Prompt Engineering</h4>
+          <p>Prompt Optimization, System Instructions, LLM Workflows (Claude, GPT)</p>
+        </div>
+        <div class="skills-col" style="grid-column: span 2; margin-top: 10px;">
+          <h4>Tools & General Skills</h4>
+          <p>Microsoft Excel (Advanced functions), Git Version Control, Logical Problem Solving, Teamwork</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
